@@ -1,0 +1,27 @@
+/* .btn {
+    background-color: red;
+    margin : 10px;
+    padding : 20px 10px;
+    border : 1px solid black;
+    border-radius: 2px;
+    height : 20px;
+    width : 100px;
+    display : flex;
+    justify-content: center ;
+    
+} */
+
+.btn {
+  background-color: #ef4444; /* Clean modern red */
+  color: #ffffff; /* White text for high contrast */
+  margin: 12px;
+  padding: 10px 24px; /* Lets padding naturally size the button instead of fixed height/width */
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  justify-content: center; /* Centers text horizontally */
+  align-items: center; /* Centers text vertically */
+  cursor: pointer;
+}
