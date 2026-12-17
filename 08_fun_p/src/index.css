@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+html , body {
+    background-color: gray;
+}
+
+input {
+    background-color: white;
+    color : black;
+    margin : 10px;
+    padding : 5px;
+    border : 1px solid black;
+}
+
+#input {
+    background-color: rgb(183, 186, 188);
+    color : black;
+}
+
+.one {
+    background-color: gray;
+    color: white;
+    display: flex;
+    flex-direction: column; /* Stacks button and h1 vertically */
+    justify-content: center;
+    align-items: center;
+}
+
+#btnRandom {
+    background-color: skyblue;
+    color: black;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin: 20px;
+    padding: 14px 28px; /* 14px top/bottom, 28px left/right makes it much bigger */
+    font-size: 20px;    /* Increases text size */
+    font-weight: bold;
+    cursor: pointer;    /* Shows hand icon on hover */
+    transition: 0.2s ease;
+}
+
+#btnRandom:hover {
+    background-color: deepskyblue;
+    transform: scale(1.05); /* Slightly pops out on hover */
+}
+
+
+#random {
+    color: #ffeb3b;                /* Bright gold/yellow pops cleanly on dark gray */
+    background-color: #2b2d30;     /* Dark card background */
+    font-size: 120px;
+    font-weight: bold;
+    line-height: 1;                /* Removes extra empty space above/below the number */
+    padding: 25px 50px;
+    margin-top: 15px;
+    border-radius: 16px;
+    border: 2px solid #444;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    min-width: 220px;              /* Keeps the box shape steady before clicking */
+    min-height: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
